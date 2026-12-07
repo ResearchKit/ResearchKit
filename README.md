@@ -172,6 +172,10 @@ The dBHL Tone Audiometry task is presented in the figure below.
 
 GitHub is our primary forum for ResearchKit. Feel free to open up issues about questions, problems, or ideas.
 
+# Related MCP resources
+
+- [ClinicalTrials.gov Biotech Studies MCP](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/) lets research teams and AI agents query live clinical study protocols and eligibility criteria with zero API key setup.
+
 # License <a name="license"></a>
 
 This project is made available under the terms of a BSD license. See the [LICENSE](LICENSE) file.
