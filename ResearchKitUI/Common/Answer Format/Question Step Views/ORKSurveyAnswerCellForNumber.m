@@ -77,13 +77,13 @@ static const CGFloat DontKnowButtonTopBottomPadding = 3.0;
    
     _dontKnowButtonActive = NO;
     
+    _textFieldView = [[ORKTextFieldView alloc] init];
+
     ORKAnswerFormat *answerFormat = self.step.answerFormat;
     {
         ORKNumericAnswerFormat *numericAnswerFormat = ORKDynamicCast(answerFormat, ORKNumericAnswerFormat);
         _textFieldView.hideUnitWhenAnswerEmpty = numericAnswerFormat ? numericAnswerFormat.hideUnitWhenAnswerIsEmpty : NO;
     }
-    
-    _textFieldView = [[ORKTextFieldView alloc] init];
 
     ORKUnitTextField *textField = _textFieldView.textField;
     
