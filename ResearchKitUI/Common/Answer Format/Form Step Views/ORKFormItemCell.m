@@ -1169,6 +1169,7 @@ NSString * const ORKClearTextViewButtonAccessibilityIdentifier = @"ORKClearTextV
     _defaultNumericAnswer = answerFormat.defaultNumericAnswer;
     
     self.textField.manageUnitAndPlaceholder = YES;
+    self.textField.hideUnitWhenAnswerEmpty = answerFormat.hideUnitWhenAnswerIsEmpty;
     self.textField.unit = answerFormat.displayUnit ?: answerFormat.unit;
     self.textField.placeholder = formItem.placeholder;
     
